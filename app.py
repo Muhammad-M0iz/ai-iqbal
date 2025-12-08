@@ -5,6 +5,8 @@ import tiktoken
 import os
 from src.model_def import GPTLanguageModel, device, block_size
 
+import utils.transport
+import utils.session
 # --- 1. Load Model & Tokenizer ---
 print(f"Loading model on: {device}")
 model = GPTLanguageModel()
