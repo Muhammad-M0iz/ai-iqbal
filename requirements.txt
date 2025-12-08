@@ -1,0 +1,6 @@
+torch
+tiktoken
+gradio
+datasets
+pyyaml
+nltk
